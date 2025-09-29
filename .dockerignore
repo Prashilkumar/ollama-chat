@@ -1,0 +1,36 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Git files
+.git/
+.gitignore
+
+# Docker files not needed inside the container
+Dockerfile*
+docker-compose.override.yml
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Node / frontend (if any)
+node_modules/
+dist/
+build/
